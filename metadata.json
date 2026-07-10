@@ -1,0 +1,8 @@
+{
+  "name": "Remix: WP note",
+  "description": "Collaborative note-taking and sketching app featuring \u0027Hey Prince\u0027 voice activation assistant, integrated inline math calculator, and real-time mesh synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
